@@ -26,7 +26,11 @@ DRAFT_PEANUT = (
 )
 
 # Final: one ingredient, one action, whole bowl transformed.
-ENTRY = DRAFT_PEANUT
+ENTRY = (
+    "Whisk one spoonful of peanut butter into the hot broth until it "
+    "melts into a silky, nutty sauce that clings to every strand, "
+    "turning thin soup into rich, toasty tan-tan ramen."
+)
 
 MIN_CHARS = 1
 MAX_CHARS = 180
