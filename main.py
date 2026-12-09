@@ -63,8 +63,16 @@ def validate(text):
         raise TypeError("entry must be a string")
     if not text.strip():
         raise ValueError("entry must not be only white space")
+    # No padding: the gate counts raw characters, so leading or
+    # trailing whitespace would waste budget and look sloppy.
+    if text != text.strip():
+        raise ValueError("entry must not have leading/trailing whitespace")
     if "\n" in text or "\r" in text:
         raise ValueError("entry must be a single line")
+    # Reject other control characters (tabs, NULs, escapes): the
+    # entry file should be plain printable text on one line.
+    if any(ord(ch) < 32 or ord(ch) == 127 for ch in text):
+        raise ValueError("entry must not contain control characters")
     count = len(text)
     if count < MIN_CHARS or count > MAX_CHARS:
         raise ValueError(
