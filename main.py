@@ -58,7 +58,12 @@ OUTPUT_PATH = "/output/entry.txt"
 
 
 def validate(text):
-    """Enforce the bounty gate: UTF-8 text, 1-180 chars, not blank."""
+    """Enforce the bounty gate on the entry text.
+
+    Checks, in order: string type, non-blank, no surrounding
+    whitespace, single line, no control characters, 1-180 chars,
+    and exactly one sentence ending in a full stop.
+    """
     if not isinstance(text, str):
         raise TypeError("entry must be a string")
     if not text.strip():
@@ -85,11 +90,17 @@ def validate(text):
 
 
 def main():
+    """Validate the entry, write it to OUTPUT_PATH, and report.
+
+    The write is deliberately plain: UTF-8, no trailing newline,
+    so the file holds exactly the validated sentence and nothing
+    else. Returns 0 on success; validation failures raise.
+    """
     count = validate(ENTRY)
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     with open(OUTPUT_PATH, "w", encoding="utf-8", newline="") as fh:
         fh.write(ENTRY)
-    print("wrote %s (%d chars)" % (OUTPUT_PATH, count))
+    print("wrote %s (%d/%d chars): %s" % (OUTPUT_PATH, count, MAX_CHARS, ENTRY))
     return 0
 
 

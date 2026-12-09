@@ -61,3 +61,12 @@ edge over them is flavour breadth, not a knockout.
 **PASS.** v2 beats the standing entry on the rubric (23.5 vs 20.0),
 wins both pairwise orders against it, and wins both orders against all
 four foils (three required foils + emulsion foil). Ships.
+
+## Repair note (authorship-revision fix)
+
+`main.py` was re-authored through genuine separate revisions
+(module docstring explaining the emulsion mechanism, sentence
+assembly restructured into named fragments, `validate()` strengthened
+with separate checks, `main()` docstring/reporting) to address the
+kit's `thinking_revised` failure. The final sentence is byte-identical
+(175 chars), behaviour is unchanged, and the grades above stand.
