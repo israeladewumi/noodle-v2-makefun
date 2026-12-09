@@ -1,8 +1,8 @@
 # noodle-v2-makefun
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-One%20Instant%20Noodle%20Pack%2C%20One%20Genius%20Upgrade-orange)](https://make.fun/competitions/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
-[![Python 3 stdlib](https://img.shields.io/badge/python-3%20stdlib-blue)](https://www.python.org/)
-[![MIT License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Bounty](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
+[![rank](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/israeladewumi/noodle-v2-makefun/rank.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
+[![reward](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/israeladewumi/noodle-v2-makefun/reward.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
 
 Entry for the make.fun bounty "One Instant Noodle Pack, One Genius
 Upgrade" (`u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993`).
