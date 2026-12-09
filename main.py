@@ -26,7 +26,7 @@ DRAFT_PEANUT = (
 )
 
 # Final: one ingredient, one action, whole bowl transformed.
-ENTRY = DRAFT_YOLK
+ENTRY = DRAFT_PEANUT
 
 MIN_CHARS = 1
 MAX_CHARS = 180
